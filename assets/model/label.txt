@@ -1,0 +1,6 @@
+Arabika Dark
+Arabika Light
+Arabika Medium
+Robusta Dark
+Robusta Light
+Robusta Medium
